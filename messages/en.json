@@ -1,0 +1,184 @@
+{
+  "meta": {
+    "title": "Thimar · Your money, bearing fruit",
+    "description": "A CMA-licensed, Shariah-compliant investment platform. Fractional sukuk and funds from SAR 100."
+  },
+  "nav": {
+    "products": "Products",
+    "how": "How it works",
+    "calculator": "Calculator",
+    "security": "Security",
+    "cta": "Get started",
+    "toggleLocale": "العربية",
+    "brandAlt": "Thimar"
+  },
+  "hero": {
+    "eyebrow": "Licensed by the Capital Market Authority",
+    "title": "Invest from <r></r>100",
+    "subtitle": "Shariah-compliant sukuk and funds. Periodic distributions, liquidity within 3 business days, and transparent fees with no surprises.",
+    "ctaPrimary": "Get started",
+    "ctaSecondary": "How Thimar works",
+    "cardLabel": "Thimar Portfolio",
+    "cardBalanceLabel": "Total portfolio",
+    "cardChange": "Year to date",
+    "cardHolder": "Demo portfolio"
+  },
+  "trust": {
+    "license": "CMA License No. 2024-071",
+    "custody": "SAMA-compliant custody",
+    "shariah": "Shariah-compliant",
+    "rating": "App rating",
+    "stats": {
+      "investors": { "value": 52000, "label": "Active investors" },
+      "aum": { "value": 1.2, "label": "Billion <r></r> under management" },
+      "distributions": { "value": 87, "label": "Million <r></r> distributions paid" }
+    },
+    "partnersLabel": "Custodians & partners"
+  },
+  "bento": {
+    "sectionEyebrow": "The product",
+    "sectionTitle": "Everything a portfolio needs, in one place",
+    "sectionSubtitle": "Tools built for clarity, not noise. Numbers before promises.",
+    "portfolio": {
+      "title": "Your portfolio",
+      "desc": "Track your investments in real time",
+      "value": "Current value"
+    },
+    "autoInvest": {
+      "title": "Auto-invest",
+      "desc": "Automatic monthly contributions toward your goals"
+    },
+    "distributions": {
+      "title": "Distributions",
+      "desc": "Receive periodic profit distributions straight to your wallet",
+      "notification": "New distribution"
+    },
+    "halal": {
+      "title": "Shariah screening",
+      "desc": "Every asset reviewed by an independent Shariah board",
+      "badge": "Shariah-approved"
+    },
+    "sukuk": {
+      "title": "Fractional sukuk",
+      "desc": "Own a fraction of sukuk from <r></r>100"
+    },
+    "roundups": {
+      "title": "Round-ups",
+      "desc": "Round up purchases and invest the change automatically"
+    }
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "Three steps, no more",
+    "steps": {
+      "verify": {
+        "title": "Verify your identity",
+        "desc": "Confirm with Nafath in under a minute"
+      },
+      "deposit": {
+        "title": "Fund your account",
+        "desc": "Deposit from <r></r>100"
+      },
+      "grow": {
+        "title": "Watch it bear fruit",
+        "desc": "Diversify and track your distributions"
+      }
+    }
+  },
+  "calculator": {
+    "eyebrow": "Calculator",
+    "title": "How much could it grow?",
+    "amountLabel": "Monthly amount",
+    "durationLabel": "Duration",
+    "years": "years",
+    "resultLabel": "Projected value",
+    "contributionsLabel": "Your total contributions",
+    "returnsLabel": "Estimated returns",
+    "assumption": "Assuming an 8% average annual return",
+    "disclaimer": "Past performance does not guarantee future results. These figures are illustrative only."
+  },
+  "faq": {
+    "title": "Questions, answered plainly",
+    "subtitle": "The things people ask before their first deposit.",
+    "items": [
+      {
+        "q": "Is Thimar genuinely Shariah-compliant?",
+        "a": "Every asset is screened and approved by an independent Shariah supervisory board before it reaches your portfolio, and holdings are reviewed on an ongoing basis."
+      },
+      {
+        "q": "What's the minimum to start?",
+        "a": "100 SAR. Fractional sukuk let you own a slice of instruments that would otherwise need far larger tickets."
+      },
+      {
+        "q": "How quickly can I withdraw?",
+        "a": "Redemption requests settle within 3 business days. There is no lock-up on standard portfolios."
+      },
+      {
+        "q": "Who regulates Thimar, and where is my money held?",
+        "a": "Thimar is licensed by the Capital Market Authority. Client assets sit with a licensed custodian, segregated from the company's own funds."
+      },
+      {
+        "q": "What are the fees?",
+        "a": "A single transparent annual management fee, shown before you invest. No entry fees, no hidden charges, no performance cuts."
+      }
+    ]
+  },
+  "security": {
+    "eyebrow": "Security",
+    "title": "Built to be trusted",
+    "residency": {
+      "title": "Your data stays in-Kingdom",
+      "desc": "PDPL-compliant and hosted inside Saudi Arabia"
+    },
+    "custody": {
+      "title": "Regulated custody",
+      "desc": "Assets held by a licensed custodian, segregated from company funds"
+    },
+    "biometric": {
+      "title": "Biometric login",
+      "desc": "Biometric protection and end-to-end encryption on every action"
+    }
+  },
+  "cta": {
+    "eyebrow": "Start today",
+    "title": "Start with one seed",
+    "subtitle": "Download the app and open your portfolio in minutes",
+    "appStore": "App Store",
+    "appStoreSub": "Download on the",
+    "googlePlay": "Google Play",
+    "googlePlaySub": "Get it on",
+    "qrLabel": "Scan to connect on LinkedIn"
+  },
+  "footer": {
+    "tagline": "Your money, bearing fruit",
+    "risk": "Investing involves risk; you may lose part or all of your capital. Value can go up as well as down.",
+    "cols": {
+      "product": "Product",
+      "company": "Company",
+      "legal": "Legal"
+    },
+    "links": {
+      "products": "Products",
+      "calculator": "Calculator",
+      "security": "Security",
+      "about": "About Thimar",
+      "careers": "Careers",
+      "contact": "Contact",
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "risk": "Risk Disclosure",
+      "license": "License"
+    },
+    "rights": "All rights reserved",
+    "licenseNote": "Thimar Financial is licensed by the Capital Market Authority."
+  },
+  "disclaimer": {
+    "badge": "Concept",
+    "title": "This isn't a real company",
+    "body": "Thimar is fictional. It's a concept site I built to show off front-end, motion, RTL, and design-system engineering. Nothing here is a real financial product, and no figure is real advice.",
+    "cta": "See the code"
+  },
+  "common": {
+    "skipToContent": "Skip to content"
+  }
+}
