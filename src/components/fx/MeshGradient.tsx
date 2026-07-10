@@ -27,7 +27,11 @@ float snoise(vec3 v){
 }`;
 
 const FRAG = `
+#ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
+#else
+precision mediump float;
+#endif
 uniform vec2 u_res;
 uniform float u_time;
 uniform float u_intensity;
@@ -73,6 +77,7 @@ function compile(gl: WebGLRenderingContext, type: number, src: string) {
   gl.shaderSource(s, src);
   gl.compileShader(s);
   if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
+    console.warn("[MeshGradient] shader compile failed:", gl.getShaderInfoLog(s));
     gl.deleteShader(s);
     return null;
   }
@@ -103,7 +108,7 @@ export function MeshGradient({
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     let raf = 0;
     let disposed = false;
@@ -112,7 +117,10 @@ export function MeshGradient({
     const start = () => {
       gl = (canvas.getContext("webgl", { antialias: false, alpha: false, depth: false }) ||
         canvas.getContext("experimental-webgl")) as WebGLRenderingContext | null;
-      if (!gl) return;
+      if (!gl) {
+        console.warn("[MeshGradient] WebGL unavailable — showing static fallback");
+        return;
+      }
 
       const vs = compile(gl, gl.VERTEX_SHADER, VERT);
       const fs = compile(gl, gl.FRAGMENT_SHADER, FRAG);
@@ -122,7 +130,10 @@ export function MeshGradient({
       gl.attachShader(prog, vs);
       gl.attachShader(prog, fs);
       gl.linkProgram(prog);
-      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+        console.warn("[MeshGradient] program link failed:", gl.getProgramInfoLog(prog));
+        return;
+      }
       gl.useProgram(prog);
 
       const buf = gl.createBuffer();
@@ -164,13 +175,9 @@ export function MeshGradient({
       let last = 0;
       const frameGap = 1000 / 30;
 
-      const loop = (now: number) => {
-        if (disposed || !gl) return;
-        raf = requestAnimationFrame(loop);
-        if (now - last < frameGap) return;
-        last = now;
+      const render = (now: number) => {
+        if (!gl) return;
         resize();
-
         mouse.x += (mouse.tx - mouse.x) * 0.06;
         mouse.y += (mouse.ty - mouse.y) * 0.06;
         gl.uniform1f(uTime, (now - t0) / 1000);
@@ -178,7 +185,16 @@ export function MeshGradient({
         gl.uniform2f(uMouse, mouse.x, mouse.y);
         gl.drawArrays(gl.TRIANGLES, 0, 3);
       };
-      raf = requestAnimationFrame(loop);
+
+      const loop = (now: number) => {
+        if (disposed || !gl) return;
+        raf = requestAnimationFrame(loop);
+        if (now - last < frameGap) return;
+        last = now;
+        render(now);
+      };
+
+      raf = requestAnimationFrame(reduced ? render : loop);
       setReady(true);
 
       return () => {
