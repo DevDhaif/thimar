@@ -1,7 +1,7 @@
 import type { Locale } from "@/i18n/routing";
 
 export const SITE = {
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://thimar.sa",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://thimar-eight.vercel.app",
   name: "Thimar",
   nameAr: "ثمار",
   twitter: "@thimar",

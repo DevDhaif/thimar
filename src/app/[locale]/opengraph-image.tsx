@@ -28,7 +28,7 @@ export default function OgImage() {
             <div style={{ width: 20, height: 26, borderRadius: 20, background: "#2FB77E" }} />
             <div style={{ width: 26, height: 40, borderRadius: 26, background: "#3DF5A6" }} />
           </div>
-          <div style={{ fontSize: 40, fontWeight: 700, letterSpacing: -1 }}>
+          <div style={{ display: "flex", fontSize: 40, fontWeight: 700, letterSpacing: -1 }}>
             thimar<span style={{ color: "#3DF5A6" }}>.</span>
           </div>
         </div>
@@ -47,7 +47,7 @@ export default function OgImage() {
               fontSize: 24,
             }}
           >
-            CMA-licensed · Shariah-compliant
+            Concept project, not a real company
           </div>
           <div style={{ fontSize: 78, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2, maxWidth: 900 }}>
             Invest from 100 SAR.
